@@ -1,22 +1,23 @@
 {
   "meta": {
-    "title": "Gullfoss Waterfall Ultimate Guide (Free Parking, Hike & Visitor Info)",
-    "description": "Plan your visit to Gullfoss Nature Reserve in Iceland. Find essential info on free parking, visitor center facilities, wheelchair access, and dog-friendly hiking paths. Open 24/7."
+    "title": "Gullfoss Waterfall Iceland | Parking, Views & Visitor Guide",
+    "description": "Plan your visit to Gullfoss Waterfall in Iceland. Find parking information, entrance fees, viewpoints, walking trails, winter access tips and Golden Circle travel advice."
   },
   "hero": {
-    "title": "Gullfoss Nature Reserve",
-    "subtitle": "Icelandic Golden Waterfall and Natural Wonder",
+    "title": "Gullfoss Waterfall",
+    "h1": "Gullfoss Waterfall – Iceland's Golden Waterfall",
+    "subtitle": "Gullfoss Nature Reserve (Friðland við Gullfoss) on the Hvítá river · Golden Circle, Iceland",
     "rating": "4.8",
-    "reviewCount": "9,001 real reviews",
+    "reviewCount": "9,143 Google reviews",
     "hours": "Open 24 Hours",
     "openMaps": "View Location",
     "bgImage": "/gallery/Gullfoss Nature Reserve_03.jpg"
   },
   "intro": {
-    "aboutTitle": "About Gullfoss Nature Reserve",
-    "aboutText": "Gullfoss (Golden Falls) is one of Iceland's most iconic and beloved natural attractions, located on the Hvítá River in the southwest of Iceland. The waterfall cascades down in two stages, with a total height of 32 meters, creating a spectacular golden mist that gives it its name.",
+    "aboutTitle": "About Gullfoss Waterfall & Nature Reserve",
+    "aboutText": "Gullfoss Waterfall is one of Iceland's most iconic natural attractions, on the Hvítá river in southwest Iceland. The waterfall drops in two stages — 11 m and 21 m — into a narrow canyon, about 32 metres in total, and the golden light in the spray gives it its name. The site is protected as Gullfoss Nature Reserve (Icelandic: Friðland við Gullfoss).",
     "title": "Discover the Golden Waterfall of Iceland",
-    "description": "Gullfoss is part of the famous Golden Circle route, alongside Thingvellir National Park and the Geysir geothermal area. The waterfall is particularly impressive during the summer months when the glacial meltwater creates a powerful flow.\n\nThe name 'Gullfoss' translates to 'Golden Falls' in English, referring to the golden hue of the water and the rainbow that often appears in the mist on sunny days. The waterfall is protected as a nature reserve, ensuring its natural beauty remains unspoiled for future generations.",
+    "description": "Gullfoss Waterfall, inside Gullfoss Nature Reserve (Friðland við Gullfoss), is one of the three core stops on the Golden Circle route alongside Þingvellir National Park and the Geysir geothermal area. Summer brings the strongest flow when glacial meltwater swells the Hvítá river.\n\nThe name 'Gullfoss' means 'Golden Falls', a reference to the golden hue of the water and the rainbow that often forms in the mist on sunny days. The area has been protected since 1979, which keeps the canyon and the viewpoints free and open to everyone.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
@@ -55,9 +56,9 @@
     "city": "Region / Location",
     "cityValue": "Southwest Iceland, Golden Circle Route, Upper Hvítá River, Downstream from Langjökull Glacier",
     "googleRating": "Google Rating",
-    "ratingValue": "4.8 (9,001 real reviews)",
+    "ratingValue": "4.8 (9,143 Google reviews · checked October 2026)",
     "address": "Address",
-    "addressValue": "Gullfoss, Bláskógabyggð, 806 Selfoss, Iceland"
+    "addressValue": "Gullfoss, Route 35, 846 Iceland"
   },
   "hours": {
     "title": "Opening Hours",
@@ -67,7 +68,7 @@
     "cafe": "Gullfoss Café & Visitor Center",
     "cafeDesc": "Seasonal opening hours apply and may change throughout the year",
     "cafeTime": "Varies by season",
-    "tip": "The nature reserve is open 24/7. Summer brings the strongest water flow, while winter visits require caution on icy paths and occasional lower-trail closures.",
+    "tip": "The nature reserve is open 24/7 year-round. Summer brings the strongest water flow, while in winter the lower path can close because of ice and snow — always check road and weather conditions before driving out.",
     "summer": "Visitor Center (Summer)",
     "summerTime": "09:00 - 20:00",
     "winter": "Visitor Center (Winter)",
@@ -83,8 +84,8 @@
     "free": "Free Admission",
     "fortressDesc": "Gullfoss waterfall and surrounding nature reserve are free to visit, no ticket required.",
     "catacombs": "Parking Information",
-    "catacombsDesc": "Both the upper and lower parking lots at Gullfoss are currently free for private cars, tour buses, and accessible parking users.",
-    "catacombsNote": "The upper lot sits beside the visitor center, restrooms, and cafe. The lower lot gives a shorter walk to the lower viewing area, though the lower path may close in icy winter conditions.",
+    "catacombsDesc": "Both the upper and lower car parks at Gullfoss are currently free for private cars, tour buses and accessible parking users (checked October 2026).",
+    "catacombsNote": "The upper lot sits beside the visitor center, restrooms and café. The lower lot gives a shorter walk to the lower viewing area, though the lower path may close in icy winter conditions. Full details on the parking page.",
     "garden": "Waterfall Viewing & Hiking",
     "gardenPrice": "Free",
     "rosenborg": "Parking Status",
@@ -112,7 +113,7 @@
     "cycling": "Cycling (Extreme)",
     "cyclingDesc": "You can cycle along Route 1 / Route 35 (approx. 117 km one way). Long distance, strong winds, and severe winter cold make it suitable only for professionals.",
     "fromStation": "From Reykjavík City / Airport",
-    "fromStationDesc": "From downtown Reykjavík or Keflavík Airport, drive about 1.5-2 hours via Route 1 then Route 35. Good road conditions year-round (4WD needed in winter).",
+    "fromStationDesc": "From downtown Reykjavík or Keflavík Airport, drive about 1.5-2 hours via Route 1 then Route 35. The road is paved and ploughed in winter, but conditions change quickly — check road and weather reports before you leave.",
     "fromSouth": "From Selfoss and South Iceland",
     "fromSouthDesc": "From Selfoss, follow Route 35 north toward the Golden Circle. Gullfoss is a practical stop when combining Geysir, Flúðir, and other South Iceland day-trip routes."
   },
@@ -183,17 +184,17 @@
       {
         "name": "Hotel Gullfoss (Nearby)",
         "desc": "A cozy hotel about 10 minutes from Gullfoss. Offers comfortable rooms and easy access to the Golden Circle route.",
-        "price": "€120-200/night"
+        "price": "ISK 17,000-29,000/night"
       },
       {
         "name": "Guesthouses in Selfoss (30 mins away)",
         "desc": "Selfoss is the nearest town with various accommodation options, from budget guesthouses to mid-range hotels.",
-        "price": "€80-150/night"
+        "price": "ISK 12,000-22,000/night"
       },
       {
         "name": "Reykjavík (2 hours away)",
         "desc": "The capital offers the widest range of accommodation. Ideal for those doing day trips to the Golden Circle.",
-        "price": "€100-300/night"
+        "price": "ISK 15,000-44,000/night"
       }
     ],
     "exitWarning": "Accommodation near Gullfoss is limited. Most visitors stay in Reykjavík, Selfoss, or Hveragerði and do day trips to the Golden Circle."
@@ -292,46 +293,21 @@
     ]
   },
   "reviews": {
-    "title": "Visitor Reviews",
-    "declaration": "Visitor feedback can be viewed via Google Maps (external link).",
-    "moreReviews": "View more reviews on Google Maps",
-    "items": [
-      {
-        "name": "John D.",
-        "date": "April 2026",
-        "rating": 5,
-        "text": "Absolutely breathtaking! The power and beauty of Gullfoss is indescribable. The mist on a sunny day creates perfect rainbows."
-      },
-      {
-        "name": "Emma S.",
-        "date": "March 2026",
-        "rating": 5,
-        "text": "A must-visit on the Golden Circle route. The walking paths are well-maintained and offer different perspectives of the waterfall."
-      },
-      {
-        "name": "Michael R.",
-        "date": "February 2026",
-        "rating": 5,
-        "text": "Visited in winter when parts were frozen - a completely different but equally magical experience. Dress warmly!"
-      },
-      {
-        "name": "Sarah L.",
-        "date": "January 2026",
-        "rating": 4,
-        "text": "Spectacular waterfall and completely free to visit, including parking. Go early to avoid the tour bus crowds."
-      }
-    ]
+    "title": "Visitor Rating",
+    "declaration": "This is an independent visitor guide. We do not publish visitor quotes ourselves — the full set of reviews is on the Google Maps listing for Gullfoss Nature Reserve (external link).",
+    "reviewsOnGoogle": "reviews on Google Maps",
+    "moreReviews": "View reviews on Google Maps"
   },
   "mapSection": {
     "title": "How to Get Here",
-    "subtitle": "Gullfoss, Bláskógabyggð, 806 Selfoss, Iceland",
+    "subtitle": "Gullfoss, Route 35, 846 Iceland · Friðland við Gullfoss",
     "openMaps": "View on Google Maps",
     "openMapsUrl": "https://maps.app.goo.gl/FKUpAyktZua15RVK8",
     "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3028.5714285714284!2d-20.2988!3d64.3282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48d7168f9a6f8e6b%3A0x8b8b8b8b8b8b8b8b!2sGullfoss!5e0!3m2!1sen!2sis!4v1700000000000!5m2!1sen!2sis"
   },
   "footer": {
-    "logo": "Gullfoss Nature Reserve",
-    "rights": "© 2026 Independent Visitor Guide to Gullfoss Nature Reserve. All rights reserved.",
+    "logo": "Gullfoss Waterfall Iceland",
+    "rights": "© 2026 Independent Visitor Guide to Gullfoss Waterfall & Gullfoss Nature Reserve (Friðland við Gullfoss). All rights reserved.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "cookies": "Cookie Settings",

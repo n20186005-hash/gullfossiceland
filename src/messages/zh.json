@@ -1,22 +1,23 @@
 {
   "meta": {
-    "title": "冰岛黄金瀑布 (Gullfoss) 游览指南：免费停车、徒步与游客中心",
-    "description": "规划您的冰岛黄金瀑布自然保护区之旅。获取关于免费停车场、游客中心、无障碍通道及狗狗友好徒步路线的最新信息。全天24小时开放。"
+    "title": "冰岛黄金瀑布 Gullfoss｜停车、观景台与游览指南",
+    "description": "规划您的冰岛黄金瀑布（Gullfoss）行程：停车场与停车费用、门票与开放时间、观景台、徒步步道、冬季路况提示以及黄金圈路线建议。"
   },
   "hero": {
-    "title": "古尔福斯自然保护区",
-    "subtitle": "冰岛黄金瀑布与自然奇观",
+    "title": "黄金瀑布 Gullfoss",
+    "h1": "黄金瀑布 Gullfoss — 冰岛的黄金瀑布",
+    "subtitle": "黄金瀑布自然保护区（Friðland við Gullfoss）· 冰岛 Hvítá 河 · 黄金圈",
     "rating": "4.8",
-    "reviewCount": "9,001 条真实评价",
+    "reviewCount": "9,143 条 Google 评价",
     "hours": "全天 24 小时开放",
     "openMaps": "查看位置",
     "bgImage": "/gallery/Gullfoss Nature Reserve_03.jpg"
   },
   "intro": {
-    "aboutTitle": "关于古尔福斯自然保护区",
-    "aboutText": "古尔福斯（Gullfoss，意为黄金瀑布）是冰岛最标志性、最受欢迎的自然景点之一，位于冰岛西南部的白河（Hvítá River）上。瀑布分两级跌落，总落差达32米，溅起的水雾在阳光下常形成绚丽的彩虹，因而得名黄金瀑布。",
+    "aboutTitle": "关于黄金瀑布与自然保护区",
+    "aboutText": "黄金瀑布（Gullfoss Waterfall）是冰岛最具代表性的自然景点之一，位于冰岛西南部 Hvítá（白河）上。瀑布分两级跌落——11 米与 21 米——坠入狭窄峡谷，总落差约 32 米；阳光下水雾泛着金色，因而得名。此地以「黄金瀑布自然保护区」受保护，冰岛语正式名称为 Friðland við Gullfoss。",
     "title": "探索冰岛的黄金瀑布",
-    "description": "古尔福斯是冰岛黄金圈（Golden Circle）的重要组成部分，与辛格维利尔国家公园（Thingvellir National Park）和盖歇尔地热区（Geysir）齐名。夏季时，冰川融水使瀑布流量达到峰值，景象极为壮观。\n\n古尔福斯这个名称意为黄金瀑布，既指水流在阳光照耀下呈现的金色光辉，也指晴天时水雾中常出现的彩虹。该瀑布作为自然保护区受到保护，确保其自然美景能够原汁原味地留给后代。",
+    "description": "黄金瀑布（Gullfoss Waterfall）位于黄金瀑布自然保护区（Friðland við Gullfoss）内，是冰岛黄金圈三大核心景点之一，另外两处为辛格韦德利国家公园（Þingvellir）与 Geysir 地热区。夏季冰川融水使 Hvítá 河流量达到高峰，景观最为壮观。\n\n「Gullfoss」意为「黄金瀑布」，既指水流在阳光下的金色光辉，也指晴天水雾中常出现的彩虹。此地自 1979 年起受保护，峡谷与观景区因此得以免费向所有人开放。",
     "visitGuide": {
       "title": "游览建议",
       "items": [
@@ -55,9 +56,9 @@
     "city": "地区 / 位置",
     "cityValue": "冰岛西南部，黄金圈路线，Hvítá（白河）上游，朗格冰川（Langjökull）下游",
     "googleRating": "谷歌评分",
-    "ratingValue": "4.8 (9,001 条真实评价)",
+    "ratingValue": "4.8 (9,143 条 Google 评价 · 2026 年 10 月核对)",
     "address": "地址",
-    "addressValue": "Gullfoss, Bláskógabyggð, 806 Selfoss, Iceland"
+    "addressValue": "Gullfoss, Route 35, 846 冰岛"
   },
   "hours": {
     "title": "开放时间",
@@ -67,7 +68,7 @@
     "cafe": "古尔福斯咖啡馆与游客中心",
     "cafeDesc": "营业时间随季节变化，建议出发前查看现场最新公告",
     "cafeTime": "按季节调整",
-    "tip": "自然保护区与观景区全年 24 小时开放。夏季水量最壮观；冬季请注意结冰步道，下层步道也可能临时关闭。",
+    "tip": "自然保护区与观景区全年 24 小时开放。夏季水量最壮观；冬季下层步道可能因结冰或积雪而关闭，出发前请查询路况与天气。",
     "summer": "游客中心（夏季）",
     "summerTime": "09:00 - 20:00",
     "winter": "游客中心（冬季）",
@@ -83,8 +84,8 @@
     "free": "免费开放",
     "fortressDesc": "古尔福斯瀑布及周围自然保护区免费开放，无需购票。",
     "catacombs": "停车信息",
-    "catacombsDesc": "Gullfoss 上下两个停车场目前均免费开放，私家车、旅游巴士和无障碍停车位均无需付费。",
-    "catacombsNote": "上层停车场紧邻游客中心、洗手间和咖啡馆；下层停车场更靠近下层观景区，但冬季下层步道可能因结冰临时关闭。",
+    "catacombsDesc": "Gullfoss 上下两个停车场目前均免费开放，私家车、旅游巴士和无障碍停车位均无需付费（2026 年 10 月核对）。",
+    "catacombsNote": "上层停车场紧邻游客中心、洗手间和咖啡馆；下层停车场更靠近下层观景区，但冬季下层步道可能因结冰临时关闭。完整比较请见停车指南页面。",
     "garden": "瀑布观景与徒步",
     "gardenPrice": "免费",
     "rosenborg": "停车状态",
@@ -112,7 +113,7 @@
     "cycling": "自行车（极限骑行）",
     "cyclingDesc": "可沿 1 号 / 35 号公路骑行，单程约 117 公里，路程长、风大、冬季严寒，仅适合专业骑行者。",
     "fromStation": "雷克雅未克市区 / 机场出发",
-    "fromStationDesc": "从雷克雅未克市中心或凯夫拉维克机场出发，自驾约 1.5-2 小时，走 1 号公路转 35 号公路，路况全年良好（冬季需四驱）。",
+    "fromStationDesc": "从雷克雅未克市中心或凯夫拉维克机场出发，自驾约 1.5-2 小时，走 1 号公路转 35 号公路。道路为铺装路面且冬季会除雪，但路况变化很快，出发前请查询路况与天气。",
     "fromSouth": "从塞尔福斯与冰岛南部前往",
     "fromSouthDesc": "若从塞尔福斯出发，可沿 35 号公路向北进入黄金圈。将 Gullfoss 与 Geysir、Flúðir 等南部日游节点串联，是很常见的行程组合。"
   },
@@ -183,17 +184,17 @@
       {
         "name": "古尔福斯酒店（附近）",
         "desc": "距离古尔福斯约10分钟车程的舒适酒店。提供舒适的客房，可轻松前往黄金圈路线。",
-        "price": "约 €120-200/晚"
+        "price": "约 ISK 17,000-29,000/晚"
       },
       {
         "name": "塞尔福斯镇住宿（30分钟车程）",
         "desc": "塞尔福斯是最近的城镇，提供各种住宿选择，从经济型宾馆到中档酒店应有尽有。",
-        "price": "约 €80-150/晚"
+        "price": "约 ISK 12,000-22,000/晚"
       },
       {
         "name": "雷克雅未克（2小时车程）",
         "desc": "首都提供最广泛的住宿选择。适合那些打算一日游黄金圈的游客。",
-        "price": "约 €100-300/晚"
+        "price": "约 ISK 15,000-44,000/晚"
       }
     ],
     "exitWarning": "古尔福斯附近的住宿有限。大多数游客选择住在雷克雅未克、塞尔福斯或惠拉盖尔济，然后一日游黄金圈。"
@@ -292,46 +293,21 @@
     ]
   },
   "reviews": {
-    "title": "游客评价",
-    "declaration": "评价信息可透过 Google Maps 查看（外部链接）。",
-    "moreReviews": "在 Google Maps 查看更多评价",
-    "items": [
-      {
-        "name": "张明",
-        "date": "2026年4月",
-        "rating": 5,
-        "text": "绝对令人叹为观止！古尔福斯的力量和美丽无法用语言描述。晴天时水雾中形成的彩虹简直完美。"
-      },
-      {
-        "name": "李华",
-        "date": "2026年3月",
-        "rating": 5,
-        "text": "黄金圈路线必访景点。步道维护得很好，可以从不同角度欣赏瀑布。"
-      },
-      {
-        "name": "王芳",
-        "date": "2026年2月",
-        "rating": 5,
-        "text": "冬季参观时部分区域结冰——完全不同的体验，同样神奇。记得穿暖和些！"
-      },
-      {
-        "name": "陈伟",
-        "date": "2026年1月",
-        "rating": 4,
-        "text": "瀑布非常壮观，而且景区和停车都免费。早点到能更好地避开旅游巴士高峰。"
-      }
-    ]
+    "title": "游客评分",
+    "declaration": "本站为独立游览指南，不自行刊登游客评语；完整评价请见 Google Maps 上 Gullfoss Nature Reserve 的页面（外部链接）。",
+    "reviewsOnGoogle": "条 Google 地图评价",
+    "moreReviews": "在 Google Maps 查看评价"
   },
   "mapSection": {
     "title": "交通指南",
-    "subtitle": "Gullfoss, Bláskógabyggð, 806 Selfoss, Iceland",
+    "subtitle": "Gullfoss, Route 35, 846 冰岛 · Friðland við Gullfoss",
     "openMaps": "在 Google Maps 查看",
     "openMapsUrl": "https://maps.app.goo.gl/FKUpAyktZua15RVK8",
     "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3028.5714285714284!2d-20.2988!3d64.3282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48d7168f9a6f8e6b%3A0x8b8b8b8b8b8b8b8b!2sGullfoss!5e0!3m2!1sen!2sis!4v1700000000000!5m2!1sen!2sis"
   },
   "footer": {
-    "logo": "古尔福斯自然保护区",
-    "rights": "© 2026 古尔福斯自然保护区独立游客指南。保留所有权利。",
+    "logo": "冰岛黄金瀑布 Gullfoss",
+    "rights": "© 2026 黄金瀑布（Gullfoss Waterfall）与黄金瀑布自然保护区（Friðland við Gullfoss）独立游览指南。保留所有权利。",
     "privacy": "隐私政策",
     "terms": "服务条款",
     "cookies": "Cookie 设置",

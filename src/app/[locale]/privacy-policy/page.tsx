@@ -1,7 +1,7 @@
 import { setRequestLocale } from 'next-intl/server';
 import { useTranslations, useLocale, useMessages } from 'next-intl';
 import type { Metadata } from 'next';
-import { buildAlternates } from '@/lib/site';
+import { buildAlternates, type SiteLocale } from '@/lib/site';
 
 export async function generateMetadata({
   params,
@@ -15,7 +15,7 @@ export async function generateMetadata({
     title: messages.privacy.title,
     description: messages.privacy.sections?.[0]?.content,
     alternates: {
-      ...buildAlternates('/privacy-policy'),
+      ...buildAlternates('/privacy-policy', locale as SiteLocale),
     },
   };
 }

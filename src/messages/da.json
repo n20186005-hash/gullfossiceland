@@ -1,22 +1,23 @@
 {
   "meta": {
-    "title": "Gullfoss guide: gratis parkering, vandrestier og visitor center",
-    "description": "Planlæg dit besøg ved Gullfoss med opdaterede oplysninger om gratis parkering, visitor center, adgang for kørestole og hundevenlige stier. Åbent døgnet rundt."
+    "title": "Gullfoss Island | parkering, udsigtspunkter og besøgsguide",
+    "description": "Planlæg dit besøg ved Gullfoss på Island: parkering, entré, udsigtspunkter, vandrestier, vinterforhold og gode råd til turen på Golden Circle."
   },
   "hero": {
-    "title": "Gullfoss Naturreservat",
-    "subtitle": "Islands gyldne vandfald og et af landets store naturikoner",
+    "title": "Gullfoss",
+    "subtitle": "Friðland við Gullfoss · Golden Circle, Island",
     "rating": "4.8",
-    "reviewCount": "9.001 ægte anmeldelser",
+    "reviewCount": "9.143 anmeldelser på Google",
     "hours": "Åbent 24 timer i døgnet",
     "openMaps": "Se placering",
-    "bgImage": "/gallery/Gullfoss Nature Reserve_03.jpg"
+    "bgImage": "/gallery/Gullfoss Nature Reserve_03.jpg",
+    "h1": "Gullfoss — Islands gyldne vandfald"
   },
   "intro": {
-    "aboutTitle": "Om Gullfoss",
-    "aboutText": "Gullfoss er en af Islands mest ikoniske og besøgte naturoplevelser, beliggende ved floden Hvítá i det sydvestlige Island. Vandfaldet falder i to trin med en samlet højdeforskel på omkring 32 meter, og det gyldne lys i tågen har givet stedet dets navn.",
+    "aboutTitle": "Om Gullfoss og naturreservatet",
+    "aboutText": "Gullfoss er en af Islands mest ikoniske naturoplevelser, beliggende ved floden Hvítá i det sydvestlige Island. Vandfaldet falder i to trin — 11 m og 21 m — ned i en snæver kløft, i alt ca. 32 meter, og det gyldne lys i vandstøvet har givet stedet dets navn. Området er fredet som Friðland við Gullfoss.",
     "title": "Oplev Islands gyldne vandfald",
-    "description": "Gullfoss er et centralt stop på den berømte Golden Circle-rute sammen med Þingvellir og Geysir. Om sommeren bliver oplevelsen endnu mere dramatisk, når smeltevand fra gletsjerne øger vandføringen.\n\nNavnet Gullfoss betyder gyldent vandfald og henviser både til lyset i vandet og de regnbuer, der ofte opstår i tågen på klare dage. Området er beskyttet som naturreservat, så landskabet bevares for fremtidige generationer.",
+    "description": "Gullfoss er et af de tre centrale stop på Golden Circle sammen med Þingvellir og Geysir. Om sommeren er oplevelsen ekstra dramatisk, når smeltevand fra gletsjerne øger vandføringen i Hvítá.\n\nNavnet Gullfoss betyder det gyldne vandfald og henviser både til lyset i vandet og de regnbuer, der ofte dannes i vandstøvet på klare dage. Området har været fredet siden 1979, og udsigtspunkterne er derfor gratis og åbne for alle.",
     "visitGuide": {
       "title": "Gode råd til besøget",
       "items": [
@@ -55,9 +56,9 @@
     "city": "Region / placering",
     "cityValue": "Sydvestisland, Golden Circle-ruten, øvre del af Hvítá, nedstrøms fra Langjökull",
     "googleRating": "Google-vurdering",
-    "ratingValue": "4.8 (9.001 ægte anmeldelser)",
+    "ratingValue": "4.8 (9.143 anmeldelser på Google · kontrolleret oktober 2026)",
     "address": "Adresse",
-    "addressValue": "Gullfoss, Bláskógabyggð, 806 Selfoss, Island"
+    "addressValue": "Gullfoss, vej 35, 846 Island"
   },
   "hours": {
     "title": "Åbningstider",
@@ -65,9 +66,9 @@
     "fortressDesc": "Åbent hele døgnet alle ugens dage med fri adgang til udsigtsområderne",
     "fortressTime": "24 timer",
     "cafe": "Gullfoss Café og visitor center",
-    "cafeDesc": "Aabningstiderne varierer efter saeson og dagens drift",
-    "cafeTime": "Varierer efter saeson",
-    "tip": "Naturreservatet og udsigtspunkterne er aabne dognets 24 timer. Om sommeren er vandfoeringen kraftigst, mens vinteren kan give isglatte stier og midlertidige lukninger af den nedre rute.",
+    "cafeDesc": "Åbningstiderne varierer efter sæson og dagens drift",
+    "cafeTime": "Varierer efter sæson",
+    "tip": "Naturreservatet og udsigtspunkterne er åbne døgnet rundt hele året. Om sommeren er vandføringen størst, men om vinteren kan den nedre sti lukke på grund af is — tjek vej- og vejrforhold, før du kører.",
     "summer": "Visitor center (sommer)",
     "summerTime": "09:00 - 20:00",
     "winter": "Visitor center (vinter)",
@@ -83,12 +84,12 @@
     "free": "Gratis adgang",
     "fortressDesc": "Gullfoss og naturområdet omkring vandfaldet kan besøges uden entré.",
     "catacombs": "Parkeringsinformation",
-    "catacombsDesc": "Både den oevre og den nedre parkeringsplads ved Gullfoss er i oejeblikket gratis for personbiler, turistbusser og handicapparkering.",
-    "catacombsNote": "Den oevre plads ligger ved visitor center, toiletter og cafe. Den nedre plads giver kortere gaafstand til de lave udsigtspunkter, men den nedre sti kan lukkes om vinteren ved is.",
+    "catacombsDesc": "Både den øvre og den nedre parkeringsplads ved Gullfoss er i øjeblikket gratis for personbiler, turistbusser og handicapparkering (kontrolleret oktober 2026).",
+    "catacombsNote": "Den øvre plads ligger ved visitor center, toiletter og café. Den nedre plads giver kortere gangafstand til de lave udsigtspunkter, men den nedre sti kan lukkes om vinteren ved is. Se parkeringssiden for detaljer.",
     "garden": "Vandfaldsoplevelse og vandreruter",
     "gardenPrice": "Gratis",
     "rosenborg": "Parkeringsstatus",
-    "adults": "Oevre parkeringsplads",
+    "adults": "Øvre parkeringsplads",
     "adultsPrice": "Gratis",
     "students": "Nedre parkeringsplads",
     "studentsPrice": "Gratis",
@@ -112,7 +113,7 @@
     "cycling": "Cykling (kun for erfarne)",
     "cyclingDesc": "Det er muligt at cykle ruten, men afstande, vind og skiftende vejr gør turen krævende.",
     "fromStation": "Fra Reykjavik eller Keflavík lufthavn",
-    "fromStationDesc": "Fra centrum af Reykjavik eller Keflavík tager køreturen normalt 1,5 til 2 timer via rute 1 og derefter vej 35.",
+    "fromStationDesc": "Fra centrum af Reykjavík eller Keflavík tager køreturen normalt 1,5 til 2 timer via rute 1 og derefter vej 35. Vejen er asfalteret og bliver ryddet om vinteren, men forholdene kan ændre sig hurtigt — tjek vej- og vejrforhold, før du kører.",
     "fromSouth": "Fra Selfoss og Sydisland",
     "fromSouthDesc": "Fra Selfoss følger du vej 35 nordpå mod Golden Circle. Gullfoss er et oplagt stop sammen med Geysir, Flúðir og andre ruter på Sydisland."
   },
@@ -183,17 +184,17 @@
       {
         "name": "Hotel Gullfoss (i nærheden)",
         "desc": "Praktisk overnatning i kort køreafstand fra vandfaldet og velegnet som base på Golden Circle.",
-        "price": "€120-200 pr. nat"
+        "price": "ISK 17.000-29.000 pr. nat"
       },
       {
         "name": "Overnatning i Selfoss (ca. 30 minutter væk)",
         "desc": "Selfoss tilbyder et bredt udvalg af muligheder fra enkle guesthouses til mere komfortable hoteller.",
-        "price": "€80-150 pr. nat"
+        "price": "ISK 12.000-22.000 pr. nat"
       },
       {
         "name": "Reykjavik (ca. 2 timer væk)",
         "desc": "Hovedstaden har det største udvalg og passer godt til dagsture på Golden Circle.",
-        "price": "€100-300 pr. nat"
+        "price": "ISK 15.000-44.000 pr. nat"
       }
     ],
     "exitWarning": "Overnatning helt tæt på Gullfoss er begrænset. Mange vælger at bo i Reykjavik, Selfoss eller nærliggende områder og tage på dagstur."
@@ -213,68 +214,100 @@
     ],
     "viewAll": "Se på Google Maps",
     "photos": [
-      { "src": "/gallery/Gullfoss Nature Reserve_01.jpg", "alt": "Overblik over vandfaldet" },
-      { "src": "/gallery/Gullfoss Nature Reserve_02.jpg", "alt": "Øvre udsigtspunkt" },
-      { "src": "/gallery/Gullfoss Nature Reserve_03.jpg", "alt": "Tåge og regnbue" },
-      { "src": "/gallery/Gullfoss Nature Reserve_04.jpg", "alt": "Nedre sti" },
-      { "src": "/gallery/Gullfoss Nature Reserve_05.jpg", "alt": "Kløftlandskab" },
-      { "src": "/gallery/Gullfoss Nature Reserve_06.jpg", "alt": "Vandfald i nærbillede" },
-      { "src": "/gallery/Gullfoss Nature Reserve_07.jpg", "alt": "Sommerens vandføring" },
-      { "src": "/gallery/Gullfoss Nature Reserve_09.jpg", "alt": "Vinter ved Gullfoss" },
-      { "src": "/gallery/Gullfoss Nature Reserve_10.jpg", "alt": "Regnbueeffekt" },
-      { "src": "/gallery/Gullfoss Nature Reserve_11.jpg", "alt": "Hvítá" },
-      { "src": "/gallery/Gullfoss Nature Reserve_12.jpg", "alt": "Visitor center" },
-      { "src": "/gallery/Gullfoss Nature Reserve_13.jpg", "alt": "Vandresti" },
-      { "src": "/gallery/Gullfoss Nature Reserve_14.jpg", "alt": "Panorama" },
-      { "src": "/gallery/Gullfoss Nature Reserve_15.jpg", "alt": "Vandets kraft" },
-      { "src": "/gallery/Gullfoss Nature Reserve_16.jpg", "alt": "Islandsk landskab" },
-      { "src": "/gallery/Gullfoss Nature Reserve_17.jpg", "alt": "Tåget stemning" },
-      { "src": "/gallery/Gullfoss Nature Reserve_18.jpg", "alt": "Golden Circle" },
-      { "src": "/gallery/Gullfoss Nature Reserve_19.jpg", "alt": "Naturreservat" },
-      { "src": "/gallery/Gullfoss Nature Reserve_20.jpg", "alt": "Aftenlys ved fossen" }
-    ]
-  },
-  "reviews": {
-    "title": "Gæsteanmeldelser",
-    "declaration": "Gæsteanmeldelser kan ses via Google Maps (eksternt link).",
-    "moreReviews": "Se flere anmeldelser på Google Maps",
-    "items": [
       {
-        "name": "Lars H.",
-        "date": "april 2026",
-        "rating": 5,
-        "text": "Et helt imponerende sted. Vandfaldets kraft er langt stærkere i virkeligheden end på billeder, og regnbuen i tågen var fantastisk."
+        "src": "/gallery/Gullfoss Nature Reserve_01.jpg",
+        "alt": "Overblik over vandfaldet"
       },
       {
-        "name": "Emma S.",
-        "date": "marts 2026",
-        "rating": 5,
-        "text": "Meget gennemført område med gode stier og flere stærke udsigtspunkter. Let at besøge på en dagstur."
+        "src": "/gallery/Gullfoss Nature Reserve_02.jpg",
+        "alt": "Øvre udsigtspunkt"
       },
       {
-        "name": "Mikkel R.",
-        "date": "februar 2026",
-        "rating": 5,
-        "text": "Om vinteren får stedet en helt anden stemning. Is, sne og tåge gør oplevelsen særligt dramatisk."
+        "src": "/gallery/Gullfoss Nature Reserve_03.jpg",
+        "alt": "Tåge og regnbue"
       },
       {
-        "name": "Sara L.",
-        "date": "januar 2026",
-        "rating": 4,
-        "text": "Smukt vandfald og let adgang. Det er en klar fordel, at både besøget og parkeringen er gratis."
+        "src": "/gallery/Gullfoss Nature Reserve_04.jpg",
+        "alt": "Nedre sti"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_05.jpg",
+        "alt": "Kløftlandskab"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_06.jpg",
+        "alt": "Vandfald i nærbillede"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_07.jpg",
+        "alt": "Sommerens vandføring"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_09.jpg",
+        "alt": "Vinter ved Gullfoss"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_10.jpg",
+        "alt": "Regnbueeffekt"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_11.jpg",
+        "alt": "Hvítá"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_12.jpg",
+        "alt": "Visitor center"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_13.jpg",
+        "alt": "Vandresti"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_14.jpg",
+        "alt": "Panorama"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_15.jpg",
+        "alt": "Vandets kraft"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_16.jpg",
+        "alt": "Islandsk landskab"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_17.jpg",
+        "alt": "Tåget stemning"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_18.jpg",
+        "alt": "Golden Circle"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_19.jpg",
+        "alt": "Naturreservat"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_20.jpg",
+        "alt": "Aftenlys ved fossen"
       }
     ]
   },
+  "reviews": {
+    "title": "Gæsternes vurdering",
+    "declaration": "Dette er en uafhængig besøgsguide. Vi offentliggør ikke selv gæstecitater — alle anmeldelser ligger på Google Maps-siden for Gullfoss (eksternt link).",
+    "reviewsOnGoogle": "anmeldelser på Google Maps",
+    "moreReviews": "Se anmeldelser på Google Maps"
+  },
   "mapSection": {
     "title": "Kort og placering",
-    "subtitle": "Gullfoss, Bláskógabyggð, 806 Selfoss, Island",
+    "subtitle": "Gullfoss, vej 35, 846 Island · Friðland við Gullfoss",
     "openMaps": "Åbn i Google Maps",
     "openMapsUrl": "https://maps.app.goo.gl/FKUpAyktZua15RVK8",
     "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3028.5714285714284!2d-20.2988!3d64.3282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48d7168f9a6f8e6b%3A0x8b8b8b8b8b8b8b8b!2sGullfoss!5e0!3m2!1sen!2sis!4v1700000000000!5m2!1sen!2sis"
   },
   "footer": {
-    "logo": "Gullfoss Naturreservat",
-    "rights": "© 2026 Uafhængig guide til Gullfoss. Alle rettigheder forbeholdes.",
+    "logo": "Gullfoss Island",
+    "rights": "© 2026 Uafhængig besøgsguide til Gullfoss og Friðland við Gullfoss. Alle rettigheder forbeholdes.",
     "privacy": "Privatlivspolitik",
     "terms": "Brugsbetingelser",
     "cookies": "Cookieindstillinger",

@@ -5,6 +5,8 @@ import { siteConfig, type SiteLocale } from '@/lib/site';
 
 const intlMiddleware = createMiddleware(routing);
 
+const APEX_HOST = 'gullfossiceland.com';
+
 function detectLocaleFromHeader(header: string | null): SiteLocale {
   const value = (header || '').toLowerCase();
 
@@ -23,7 +25,29 @@ function detectLocaleFromHeader(header: string | null): SiteLocale {
   return siteConfig.defaultLocale;
 }
 
+/** Permanent redirect from the apex domain to the canonical www host. */
+function wwwRedirect(request: NextRequest) {
+  const host = request.headers.get('host') || '';
+
+  if (!host.startsWith(`${APEX_HOST}`)) {
+    return null;
+  }
+
+  const url = request.nextUrl.clone();
+  url.host = `www.${APEX_HOST}`;
+  url.protocol = 'https';
+  url.port = '';
+
+  return NextResponse.redirect(url, 308);
+}
+
 export default function middleware(request: NextRequest) {
+  const canonicalHost = wwwRedirect(request);
+
+  if (canonicalHost) {
+    return canonicalHost;
+  }
+
   if (request.nextUrl.pathname === '/') {
     const userAgent = request.headers.get('user-agent') || '';
     const isBot = /bot|crawl|spider|slurp|bingpreview/i.test(userAgent);
@@ -31,7 +55,8 @@ export default function middleware(request: NextRequest) {
       ? siteConfig.defaultLocale
       : detectLocaleFromHeader(request.headers.get('accept-language'));
 
-    return NextResponse.redirect(new URL(`/${locale}`, request.url), 302);
+    // Permanent redirect so that `/` and `/en` do not compete in search results.
+    return NextResponse.redirect(new URL(`/${locale}`, request.url), isBot ? 308 : 302);
   }
 
   return intlMiddleware(request);

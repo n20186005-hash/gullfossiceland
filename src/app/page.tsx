@@ -1,6 +1,6 @@
-import { redirect } from 'next/navigation';
+import { permanentRedirect } from 'next/navigation';
 import { siteConfig } from '@/lib/site';
 
 export default function RootPage() {
-  redirect(`/${siteConfig.defaultLocale}`);
+  permanentRedirect(`/${siteConfig.defaultLocale}`);
 }

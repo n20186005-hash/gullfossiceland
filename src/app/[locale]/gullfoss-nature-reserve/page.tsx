@@ -1,4 +1,4 @@
-import { redirect } from 'next/navigation';
+import { permanentRedirect } from 'next/navigation';
 import { getLocalePath, type SiteLocale } from '@/lib/site';
 
 export default async function GullfossPage({
@@ -7,5 +7,5 @@ export default async function GullfossPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  redirect(getLocalePath(locale as SiteLocale));
+  permanentRedirect(getLocalePath(locale as SiteLocale));
 }

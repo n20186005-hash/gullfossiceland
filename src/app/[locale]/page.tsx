@@ -11,12 +11,24 @@ import GullfossInfoSection from '@/components/GullfossInfoSection';
 import GullfossRouteSection from '@/components/GullfossRouteSection';
 import GullfossPhotoSpotsSection from '@/components/GullfossPhotoSpotsSection';
 import HotelsSection from '@/components/HotelsSection';
-import GullfossGallery from '@/components/GullfossGallery';
+import TopicLinks from '@/components/TopicLinks';
 import GullfossFaqSection from '@/components/GullfossFaqSection';
+import GullfossGallery from '@/components/GullfossGallery';
 import GullfossReviews from '@/components/GullfossReviews';
 import GullfossMapEmbed from '@/components/GullfossMapEmbed';
 import Footer from '@/components/Footer';
-import { buildAlternates, getFaqTitle, getHomeSeo, getParkingFaq, siteConfig, type SiteLocale } from '@/lib/site';
+import {
+  buildAlternates,
+  buildAttractionSchema,
+  buildFaqSchema,
+  getFaqTitle,
+  getHomeFaq,
+  getHomeSeo,
+  getAbsoluteUrl,
+  getLocalePath,
+  siteConfig,
+  type SiteLocale,
+} from '@/lib/site';
 
 export async function generateMetadata({
   params,
@@ -25,17 +37,23 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const seo = getHomeSeo(locale as SiteLocale);
+  const url = getAbsoluteUrl(getLocalePath(locale as SiteLocale));
 
   return {
     title: seo.title,
     description: seo.description,
-    alternates: buildAlternates(),
+    alternates: buildAlternates('', locale as SiteLocale),
     openGraph: {
       title: seo.title,
       description: seo.description,
-      url: `${siteConfig.url}/${locale}`,
+      url,
       siteName: siteConfig.guideName,
-      type: 'article',
+      type: 'website',
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: seo.title,
+      description: seo.description,
     },
   };
 }
@@ -47,24 +65,19 @@ export default async function HomePage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const faqItems = getParkingFaq(locale as SiteLocale);
-  const faqTitle = getFaqTitle(locale as SiteLocale);
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    inLanguage: locale,
-    mainEntity: faqItems.map((item) => ({
-      '@type': 'Question',
-      name: item.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.answer,
-      },
-    })),
-  };
+
+  const siteLocale = locale as SiteLocale;
+  const faqItems = getHomeFaq(siteLocale);
+  const faqTitle = getFaqTitle(siteLocale);
+  const attractionSchema = buildAttractionSchema(siteLocale);
+  const faqSchema = buildFaqSchema(faqItems);
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(attractionSchema) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
@@ -81,9 +94,10 @@ export default async function HomePage({
         <GullfossRouteSection />
         <GullfossPhotoSpotsSection />
         <HotelsSection />
+        <TopicLinks locale={siteLocale} />
         <GullfossFaqSection title={faqTitle} items={faqItems} />
         <GullfossGallery />
-        <GullfossReviews />
+        <GullfossReviews locale={siteLocale} />
         <GullfossMapEmbed />
       </main>
       <Footer />

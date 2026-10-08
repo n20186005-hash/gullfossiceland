@@ -1,22 +1,23 @@
 {
   "meta": {
-    "title": "Leiðarvísir um Gullfoss: ókeypis bílastæði, gönguleiðir og gestamiðstöð",
-    "description": "Skipuleggðu heimsókn til Gullfoss með upplýsingum um ókeypis bílastæði, gestamiðstöð, aðgengi fyrir hjólastóla og gönguleiðir þar sem hundar eru velkomnir. Opið allan sólarhringinn."
+    "title": "Gullfoss: bílastæði, útsýnispallar og leiðarvísir fyrir gesti",
+    "description": "Skipuleggðu heimsókn að Gullfossi. Upplýsingar um bílastæði, aðgang, útsýnispalla, gönguleiðir, vetraraðstæður og ferðir um Gullna hringinn."
   },
   "hero": {
-    "title": "Friðland við Gullfoss",
-    "subtitle": "Gullfoss og eitt þekktasta náttúruundur Íslands",
+    "title": "Gullfoss",
+    "subtitle": "Friðland við Gullfoss · Gullni hringurinn, Ísland",
     "rating": "4.8",
-    "reviewCount": "9.001 raunverulegar umsagnir",
+    "reviewCount": "9.143 umsagnir á Google",
     "hours": "Opið allan sólarhringinn",
     "openMaps": "Sjá staðsetningu",
-    "bgImage": "/gallery/Gullfoss Nature Reserve_03.jpg"
+    "bgImage": "/gallery/Gullfoss Nature Reserve_03.jpg",
+    "h1": "Gullfoss — gullni fossinn á Hvítá"
   },
   "intro": {
-    "aboutTitle": "Um Gullfoss",
-    "aboutText": "Gullfoss er einn þekktasti og vinsælasti náttúrustaður Íslands, staðsettur í Hvítá á Suðvesturlandi. Fossinn fellur í tveimur þrepum, alls um 32 metra, og gyllt mistur í sólskini skýrir vel nafnið Gullfoss.",
+    "aboutTitle": "Um Gullfoss og friðlandið",
+    "aboutText": "Gullfoss er einn þekktasti náttúrustaður Íslands, á Hvítá í Suðvesturlandi. Fossinn fellur í tveimur þrepum, 11 m og 21 m, ofan í þröngt gljúfur, samtals um 32 metra, og gyllt birtan í úðanum skýrir nafnið. Svæðið er friðlýst sem Friðland við Gullfoss.",
     "title": "Uppgötvaðu gullna foss Íslands",
-    "description": "Gullfoss er lykilstopp á Gullna hringnum ásamt Þingvöllum og Geysi. Á sumrin verður fossinn sérstaklega áhrifamikill þegar jökulvatn eykur rennslið.\n\nHeitið Gullfoss vísar bæði til gylltrar birtu í vatninu og regnboga sem sjást oft í úðanum á björtum dögum. Svæðið er friðlýst og náttúrugæðum þess er haldið óspilltum fyrir komandi kynslóðir.",
+    "description": "Gullfoss er eitt af þremur meginstoppum Gullna hringsins ásamt Þingvöllum og Geysi. Á sumrin verður fossinn sérstaklega áhrifamikill þegar jökulvatn eykur rennsli Hvítár.\n\nHeitið Gullfoss vísar bæði til gylltrar birtu í vatninu og regnboga sem sjást oft í úðanum á björtum dögum. Svæðið hefur verið friðlýst frá 1979 og útsýnissvæðin eru því ókeypis og opin öllum.",
     "visitGuide": {
       "title": "Góð ráð fyrir heimsókn",
       "items": [
@@ -55,9 +56,9 @@
     "city": "Svæði / staðsetning",
     "cityValue": "Suðvesturland, Gullni hringurinn, efri hluti Hvítár, neðan við Langjökul",
     "googleRating": "Google einkunn",
-    "ratingValue": "4.8 (9.001 raunverulegar umsagnir)",
+    "ratingValue": "4.8 (9.143 umsagnir á Google · skoðað í október 2026)",
     "address": "Heimilisfang",
-    "addressValue": "Gullfoss, Bláskógabyggð, 806 Selfoss, Ísland"
+    "addressValue": "Gullfoss, vegur 35, 846 Ísland"
   },
   "hours": {
     "title": "Opnunartími",
@@ -65,9 +66,9 @@
     "fortressDesc": "Opið allan sólarhringinn alla daga vikunnar, frír aðgangur að öllum útsýnissvæðum",
     "fortressTime": "24 tímar",
     "cafe": "Gullfosskaffi og gestamiðstöð",
-    "cafeDesc": "Opnunartimar breytast eftir arstida og thjonustu a svaeðinu",
-    "cafeTime": "Breytilegt eftir arstida",
-    "tip": "Fridlandid og utsynissvaedin eru opin allan solarhringinn. Sumarið er vatnsmest, en a veturna þarf ad gaeta varuðar vegna halku og lokana a nedri leidum.",
+    "cafeDesc": "Opnunartími breytist eftir árstíðum og þjónustu á svæðinu",
+    "cafeTime": "Breytilegt eftir árstíðum",
+    "tip": "Friðlandið og útsýnissvæðin eru opin allan sólarhringinn allt árið. Sumarið er vatnsmest, en að vetri getur neðri stígurinn lokast vegna hálku — kynntu þér veg- og veðurfar áður en þú leggur af stað.",
     "summer": "Gestamiðstöð (sumar)",
     "summerTime": "09:00 - 20:00",
     "winter": "Gestamiðstöð (vetur)",
@@ -82,17 +83,17 @@
     "fortress": "Friðland og fossútsýni",
     "free": "Ókeypis aðgangur",
     "fortressDesc": "Gullfoss og friðlandið í kring eru opin án aðgangseyris.",
-    "catacombs": "Bilastaedaupplýsingar",
-    "catacombsDesc": "Bilastaedin efra og nedra megin vid Gullfoss eru um þessar mundir okeypis fyrir einkabila, ferdamannarutur og adgengileg stedi.",
-    "catacombsNote": "Efra bilastaedid er vid gestamidstod, salerni og kaffihus. Nedra bilastaedid er naer fossinum, en nedri stigurinn getur lokast yfir veturinn vegna halku.",
+    "catacombs": "Bílastæðaupplýsingar",
+    "catacombsDesc": "Bílastæðin efra og neðra megin við Gullfoss eru um þessar mundir ókeypis fyrir einkabíla, ferðamannarútur og aðgengileg stæði (skoðað í október 2026).",
+    "catacombsNote": "Efra bílastæðið er við gestamiðstöð, salerni og kaffihús. Neðra stæðið er styttra frá neðri útsýnisstöðunum, en neðri stígurinn getur lokast að vetri vegna hálku. Nánar á bílastæðasíðunni.",
     "garden": "Fossaskoðun og gönguleiðir",
     "gardenPrice": "Ókeypis",
-    "rosenborg": "Stada bilastaeda",
-    "adults": "Efra bilastaedi",
-    "adultsPrice": "Okeypis",
-    "students": "Nedra bilastaedi",
-    "studentsPrice": "Okeypis",
-    "under17": "Adgengileg stedi",
+    "rosenborg": "Staða bílastæða",
+    "adults": "Efra bílastæði",
+    "adultsPrice": "Ókeypis",
+    "students": "Neðra bílastæði",
+    "studentsPrice": "Ókeypis",
+    "under17": "Aðgengileg stæði",
     "under17Price": "Ókeypis",
     "card": "Leiðsagðar ferðir",
     "cardPrice": "Breytilegt eftir ferðaskipuleggjanda"
@@ -112,7 +113,7 @@
     "cycling": "Hjólreiðar (aðeins fyrir vana)",
     "cyclingDesc": "Það er mögulegt að hjóla leiðina, en vegalengdir, vindur og breytilegt veður gera ferðina krefjandi.",
     "fromStation": "Frá Reykjavík eða Keflavíkurflugvelli",
-    "fromStationDesc": "Frá miðbæ Reykjavíkur eða Keflavíkurflugvelli tekur aksturinn yfirleitt 1,5 til 2 klukkustundir um þjóðveg 1 og síðan veg 35.",
+    "fromStationDesc": "Frá miðbæ Reykjavíkur eða Keflavíkurflugvelli tekur aksturinn yfirleitt 1,5 til 2 klukkustundir um þjóðveg 1 og síðan veg 35. Vegurinn er malbikaður og mokaður að vetri, en aðstæður breytast hratt — kynntu þér veg- og veðurfar áður en þú leggur af stað.",
     "fromSouth": "Frá Selfossi og Suðurlandi",
     "fromSouthDesc": "Frá Selfossi er ekið norður veg 35 inn á Gullna hringinn. Gullfoss hentar vel sem stopp með Geysi, Flúðum og öðrum áfangastöðum á Suðurlandi."
   },
@@ -183,17 +184,17 @@
       {
         "name": "Hotel Gullfoss (í grenndinni)",
         "desc": "Hentug gisting í stuttri akstursfjarlægð frá fossinum og góð staðsetning fyrir Gullna hringinn.",
-        "price": "€120-200 á nótt"
+        "price": "ISK 17.000-29.000 fyrir nótt"
       },
       {
         "name": "Gististaðir á Selfossi (um 30 mínútur í burtu)",
         "desc": "Selfoss býður upp á fjölbreytt úrval gistimöguleika frá einföldum gistiheimilum upp í þægileg hótel.",
-        "price": "€80-150 á nótt"
+        "price": "ISK 12.000-22.000 fyrir nótt"
       },
       {
         "name": "Reykjavík (um 2 klukkustundir í burtu)",
         "desc": "Höfuðborgin býður upp á mesta úrvalið og hentar vel þeim sem fara dagsferð um Gullna hringinn.",
-        "price": "€100-300 á nótt"
+        "price": "ISK 15.000-44.000 fyrir nótt"
       }
     ],
     "exitWarning": "Gisting mjög nærri Gullfossi er takmörkuð. Margir gista í Reykjavík, Selfossi eða nærliggjandi byggðum og fara dagsferð."
@@ -213,68 +214,100 @@
     ],
     "viewAll": "Skoða á Google Maps",
     "photos": [
-      { "src": "/gallery/Gullfoss Nature Reserve_01.jpg", "alt": "Yfirlit yfir fossinn" },
-      { "src": "/gallery/Gullfoss Nature Reserve_02.jpg", "alt": "Efri útsýnispallur" },
-      { "src": "/gallery/Gullfoss Nature Reserve_03.jpg", "alt": "Úði og regnbogi" },
-      { "src": "/gallery/Gullfoss Nature Reserve_04.jpg", "alt": "Neðri stígur" },
-      { "src": "/gallery/Gullfoss Nature Reserve_05.jpg", "alt": "Gljúfur" },
-      { "src": "/gallery/Gullfoss Nature Reserve_06.jpg", "alt": "Nærmynd af fossinum" },
-      { "src": "/gallery/Gullfoss Nature Reserve_07.jpg", "alt": "Sumarrennsli" },
-      { "src": "/gallery/Gullfoss Nature Reserve_09.jpg", "alt": "Vetur við Gullfoss" },
-      { "src": "/gallery/Gullfoss Nature Reserve_10.jpg", "alt": "Regnbogi" },
-      { "src": "/gallery/Gullfoss Nature Reserve_11.jpg", "alt": "Hvítá" },
-      { "src": "/gallery/Gullfoss Nature Reserve_12.jpg", "alt": "Gestamiðstöð" },
-      { "src": "/gallery/Gullfoss Nature Reserve_13.jpg", "alt": "Gönguleið" },
-      { "src": "/gallery/Gullfoss Nature Reserve_14.jpg", "alt": "Víðsýni" },
-      { "src": "/gallery/Gullfoss Nature Reserve_15.jpg", "alt": "Kraftur fossins" },
-      { "src": "/gallery/Gullfoss Nature Reserve_16.jpg", "alt": "Íslenskt landslag" },
-      { "src": "/gallery/Gullfoss Nature Reserve_17.jpg", "alt": "Mistri umlukt andrúmsloft" },
-      { "src": "/gallery/Gullfoss Nature Reserve_18.jpg", "alt": "Gullni hringurinn" },
-      { "src": "/gallery/Gullfoss Nature Reserve_19.jpg", "alt": "Friðland" },
-      { "src": "/gallery/Gullfoss Nature Reserve_20.jpg", "alt": "Kvöldbirta við fossinn" }
-    ]
-  },
-  "reviews": {
-    "title": "Umsagnir gesta",
-    "declaration": "Umsagnir gesta má skoða á Google Maps (ytri hlekkur).",
-    "moreReviews": "Sjá fleiri umsagnir á Google Maps",
-    "items": [
       {
-        "name": "Aron H.",
-        "date": "apríl 2026",
-        "rating": 5,
-        "text": "Ótrúlega áhrifamikið. Fossinn er miklu kraftmeiri í raun en á myndum og regnboginn í úðanum var stórkostlegur."
+        "src": "/gallery/Gullfoss Nature Reserve_01.jpg",
+        "alt": "Yfirlit yfir fossinn"
       },
       {
-        "name": "Elín S.",
-        "date": "mars 2026",
-        "rating": 5,
-        "text": "Mjög vel upp byggt svæði með góðum stígum og fallegu útsýni af mörgum sjónarhornum."
+        "src": "/gallery/Gullfoss Nature Reserve_02.jpg",
+        "alt": "Efri útsýnispallur"
       },
       {
-        "name": "Mikael R.",
-        "date": "febrúar 2026",
-        "rating": 5,
-        "text": "Vetrarheimsókn gaf allt aðra stemningu. Klaki og snjór gera svæðið einstakt, en góðir skór skipta miklu."
+        "src": "/gallery/Gullfoss Nature Reserve_03.jpg",
+        "alt": "Úði og regnbogi"
       },
       {
-        "name": "Sara L.",
-        "date": "janúar 2026",
-        "rating": 4,
-        "text": "Fallegur foss og auðvelt að heimsækja. Það er stór kostur að bæði aðgangur og bílastæði eru ókeypis."
+        "src": "/gallery/Gullfoss Nature Reserve_04.jpg",
+        "alt": "Neðri stígur"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_05.jpg",
+        "alt": "Gljúfur"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_06.jpg",
+        "alt": "Nærmynd af fossinum"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_07.jpg",
+        "alt": "Sumarrennsli"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_09.jpg",
+        "alt": "Vetur við Gullfoss"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_10.jpg",
+        "alt": "Regnbogi"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_11.jpg",
+        "alt": "Hvítá"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_12.jpg",
+        "alt": "Gestamiðstöð"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_13.jpg",
+        "alt": "Gönguleið"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_14.jpg",
+        "alt": "Víðsýni"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_15.jpg",
+        "alt": "Kraftur fossins"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_16.jpg",
+        "alt": "Íslenskt landslag"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_17.jpg",
+        "alt": "Mistri umlukt andrúmsloft"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_18.jpg",
+        "alt": "Gullni hringurinn"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_19.jpg",
+        "alt": "Friðland"
+      },
+      {
+        "src": "/gallery/Gullfoss Nature Reserve_20.jpg",
+        "alt": "Kvöldbirta við fossinn"
       }
     ]
   },
+  "reviews": {
+    "title": "Einkunn gesta",
+    "declaration": "Þetta er óháður leiðarvísir. Við birtum ekki eigin umsagnir gesta — allar umsagnir eru á Google Maps-síðu Gullfoss (ytri hlekkur).",
+    "reviewsOnGoogle": "umsagnir á Google Maps",
+    "moreReviews": "Sjá umsagnir á Google Maps"
+  },
   "mapSection": {
     "title": "Kort og staðsetning",
-    "subtitle": "Gullfoss, Bláskógabyggð, 806 Selfoss, Ísland",
+    "subtitle": "Gullfoss, vegur 35, 846 Ísland · Friðland við Gullfoss",
     "openMaps": "Opna í Google Maps",
     "openMapsUrl": "https://maps.app.goo.gl/FKUpAyktZua15RVK8",
     "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3028.5714285714284!2d-20.2988!3d64.3282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48d7168f9a6f8e6b%3A0x8b8b8b8b8b8b8b8b!2sGullfoss!5e0!3m2!1sen!2sis!4v1700000000000!5m2!1sen!2sis"
   },
   "footer": {
-    "logo": "Friðland við Gullfoss",
-    "rights": "© 2026 Óháð leiðsögn um Gullfoss. Öll réttindi áskilin.",
+    "logo": "Gullfoss",
+    "rights": "© 2026 Óháður leiðarvísir um Gullfoss og Friðlandið við Gullfoss. Öll réttindi áskilin.",
     "privacy": "Persónuverndarstefna",
     "terms": "Notkunarskilmálar",
     "cookies": "Stillingar á vefkökum",

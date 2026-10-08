@@ -1,7 +1,7 @@
 import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import CookieSettingsClient from './CookieSettingsClient';
-import { buildAlternates } from '@/lib/site';
+import { buildAlternates, type SiteLocale } from '@/lib/site';
 
 export async function generateMetadata({
   params,
@@ -15,7 +15,7 @@ export async function generateMetadata({
     title: messages.cookieSettings.title,
     description: messages.cookieSettings.description,
     alternates: {
-      ...buildAlternates('/cookie-settings'),
+      ...buildAlternates('/cookie-settings', locale as SiteLocale),
     },
   };
 }

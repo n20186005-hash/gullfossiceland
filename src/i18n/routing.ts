@@ -9,6 +9,10 @@ export const routing = defineRouting({
   },
   pathnames: {
     '/': '/',
+    '/parking': '/parking',
+    '/entrance-fee': '/entrance-fee',
+    '/visitor-center': '/visitor-center',
+    '/hiking-trails': '/hiking-trails',
     '/gullfoss-nature-reserve': '/gullfoss-nature-reserve',
     '/privacy-policy': '/privacy-policy',
     '/terms-of-service': '/terms-of-service',
