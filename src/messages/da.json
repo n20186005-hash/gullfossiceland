@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "Gullfoss Island | parkering, udsigtspunkter og besøgsguide",
-    "description": "Planlæg dit besøg ved Gullfoss på Island: parkering, entré, udsigtspunkter, vandrestier, vinterforhold og gode råd til turen på Golden Circle."
+    "title": "Gullfoss i Island | Udsigtspunkter, parkering og vinteradgang",
+    "description": "Se begge fald fra den øvre platform, eller følg den nedre sti tættere på Gullfoss. Find den rette parkering ved vej 35, og læs om vinterlukninger."
   },
   "hero": {
     "title": "Gullfoss",
     "subtitle": "Friðland við Gullfoss · Golden Circle, Island",
     "rating": "4.8",
     "reviewCount": "9.143 anmeldelser på Google",
-    "hours": "Åbent 24 timer i døgnet",
+    "hours": "Se skiltene på stedet",
     "openMaps": "Se placering",
     "bgImage": "/gallery/Gullfoss Nature Reserve_03.jpg",
     "h1": "Gullfoss — Islands gyldne vandfald"
@@ -22,9 +22,9 @@
       "title": "Gode råd til besøget",
       "items": [
         "Kom tidligt om morgenen eller senere på eftermiddagen for blødere lys og færre besøgende",
-        "Selve vandfaldet kan opleves gratis, og området er tilgængeligt året rundt",
+        "Se begge fald oppefra, før du beslutter dig for at gå ned.",
         "Brug vandtæt tøj, da tågen kan være kraftig, især om sommeren",
-        "Spring ikke stien til den øvre udsigtsplatform over"
+        "Tjek om den nedre sti er lukket, før du tager trappen."
       ]
     },
     "highlights": {
@@ -63,12 +63,12 @@
   "hours": {
     "title": "Åbningstider",
     "fortress": "Naturreservat og udsigtspunkter",
-    "fortressDesc": "Åbent hele døgnet alle ugens dage med fri adgang til udsigtsområderne",
-    "fortressTime": "24 timer",
+    "fortressDesc": "Tjek vejr og vejforhold inden afgang. Selv når vej 35 er åben, kan stierne være lukkede.",
+    "fortressTime": "Se skiltene på stedet",
     "cafe": "Gullfoss Café og visitor center",
     "cafeDesc": "Åbningstiderne varierer efter sæson og dagens drift",
     "cafeTime": "Varierer efter sæson",
-    "tip": "Naturreservatet og udsigtspunkterne er åbne døgnet rundt hele året. Om sommeren er vandføringen størst, men om vinteren kan den nedre sti lukke på grund af is — tjek vej- og vejrforhold, før du kører.",
+    "tip": "Når vandstøvet fryser, kan den nedre sti lukke. Kraftigt snefald kan også lukke trappen mellem pladserne uafhængigt af stien. Respektér afspærringer og personalets anvisninger.",
     "summer": "Visitor center (sommer)",
     "summerTime": "09:00 - 20:00",
     "winter": "Visitor center (vinter)",
@@ -84,8 +84,8 @@
     "free": "Gratis adgang",
     "fortressDesc": "Gullfoss og naturområdet omkring vandfaldet kan besøges uden entré.",
     "catacombs": "Parkeringsinformation",
-    "catacombsDesc": "Både den øvre og den nedre parkeringsplads ved Gullfoss er i øjeblikket gratis for personbiler, turistbusser og handicapparkering (kontrolleret oktober 2026).",
-    "catacombsNote": "Den øvre plads ligger ved visitor center, toiletter og café. Den nedre plads giver kortere gangafstand til de lave udsigtspunkter, men den nedre sti kan lukkes om vinteren ved is. Se parkeringssiden for detaljer.",
+    "catacombsDesc": "Følg skiltene mod Gullfoss. Brug den øvre parkeringsplads ved Gullfosskaffi til almindelig parkering. Her begynder stien til den øvre platform.",
+    "catacombsNote": "Den nedre plads er forbeholdt busser og handicapparkering for besøgende med nedsat mobilitet. Det gælder også, når den øvre plads er fuld.",
     "garden": "Vandfaldsoplevelse og vandreruter",
     "gardenPrice": "Gratis",
     "rosenborg": "Parkeringsstatus",
@@ -138,10 +138,10 @@
     "title": "Anbefalet besøgsrute",
     "overview": "De fleste bruger 1 til 2 timer ved Gullfoss. Kører du hele Golden Circle, er det oplagt at besøge stedet efter Geysir og kombinere både de øvre og nedre udsigtspunkter.",
     "steps": [
-      "Vaelg den oevre eller nedre parkeringsplads alt efter om du prioriterer faciliteter eller kortere gaafstand til vandfaldet",
+      "Følg skiltene fra vej 35 til almindelig parkering på den øvre plads.",
       "Gå forbi visitor center for toiletter, information og opdateringer om stiernes forhold",
-      "Begynd ved den øvre platform for det bedste overblik over vandfaldet og kløften",
-      "Fortsæt ned ad den nedre sti for at komme tættere på vandet og mærke kraften fra fossen",
+      "Se ned i kløften fra den øvre platform.",
+      "Er stien åben, kan du gå tættere på vandstøvet og vende tilbage samme vej.",
       "Udnyt solrige perioder til at fotografere regnbuer i tågen",
       "Tag en pause i caféen, især hvis vejret er koldt eller blæsende",
       "Kontrollér stiforholdene før du går ned på den nederste rute i vinterhalvåret"

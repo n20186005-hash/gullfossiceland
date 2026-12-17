@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Gullfoss Waterfall Iceland | Parking, Views & Visitor Guide",
-    "description": "Plan your visit to Gullfoss Waterfall in Iceland. Find parking information, entrance fees, viewpoints, walking trails, winter access tips and Golden Circle travel advice."
+    "title": "Gullfoss Waterfall, Iceland | Viewpoints, Parking & Winter Access",
+    "description": "Choose between the upper panorama and the lower spray trail at Gullfoss Waterfall. Find the right car park on Route 35 and check which paths can close in winter."
   },
   "hero": {
     "title": "Gullfoss Waterfall",
@@ -9,7 +9,7 @@
     "subtitle": "Gullfoss Nature Reserve (Friðland við Gullfoss) on the Hvítá river · Golden Circle, Iceland",
     "rating": "4.8",
     "reviewCount": "9,143 Google reviews",
-    "hours": "Open 24 Hours",
+    "hours": "Check local signs",
     "openMaps": "View Location",
     "bgImage": "/gallery/Gullfoss Nature Reserve_03.jpg"
   },
@@ -22,9 +22,9 @@
       "title": "Visit Tips",
       "items": [
         "Visit early morning or late afternoon for the best lighting and fewer crowds",
-        "The waterfall is free to visit and accessible year-round",
+        "See both drops from above before deciding whether to descend.",
         "Wear waterproof clothing as the mist can be intense, especially in summer",
-        "Don't miss the walking path that leads to the upper observation platform"
+        "Check the lower trail gate before taking the stairs."
       ]
     },
     "highlights": {
@@ -63,12 +63,12 @@
   "hours": {
     "title": "Opening Hours",
     "fortress": "Nature Reserve & Viewing Platforms",
-    "fortressDesc": "Open 24 hours, 7 days a week, free access to all viewing areas",
-    "fortressTime": "24 Hours",
+    "fortressDesc": "Check road and weather reports before driving. An open Route 35 tells you nothing about the condition of the footpaths.",
+    "fortressTime": "Check local signs",
     "cafe": "Gullfoss Café & Visitor Center",
     "cafeDesc": "Seasonal opening hours apply and may change throughout the year",
     "cafeTime": "Varies by season",
-    "tip": "The nature reserve is open 24/7 year-round. Summer brings the strongest water flow, while in winter the lower path can close because of ice and snow — always check road and weather conditions before driving out.",
+    "tip": "Frozen spray can close the lower footpath. Heavy snow can also close the stairs between the lots separately. Follow barriers and ranger instructions even if others walk past.",
     "summer": "Visitor Center (Summer)",
     "summerTime": "09:00 - 20:00",
     "winter": "Visitor Center (Winter)",
@@ -84,8 +84,8 @@
     "free": "Free Admission",
     "fortressDesc": "Gullfoss waterfall and surrounding nature reserve are free to visit, no ticket required.",
     "catacombs": "Parking Information",
-    "catacombsDesc": "Both the upper and lower car parks at Gullfoss are currently free for private cars, tour buses and accessible parking users (checked October 2026).",
-    "catacombsNote": "The upper lot sits beside the visitor center, restrooms and café. The lower lot gives a shorter walk to the lower viewing area, though the lower path may close in icy winter conditions. Full details on the parking page.",
+    "catacombsDesc": "Follow the signs for Gullfoss and use the upper car park by Gullfosskaffi for general parking. The path to the upper platform starts here.",
+    "catacombsNote": "The lower car park is reserved for buses and accessible parking for visitors with reduced mobility. It is not overflow parking, even if the upper lot is full.",
     "garden": "Waterfall Viewing & Hiking",
     "gardenPrice": "Free",
     "rosenborg": "Parking Status",
@@ -138,10 +138,10 @@
     "title": "Recommended Route",
     "overview": "A half-day or full-day trip is recommended. If doing the Golden Circle, visit Gullfoss after Geysir (about 10 minutes drive). Spend 1-2 hours at the site to fully experience the waterfall from different viewpoints.",
     "steps": [
-      "Arrive at the parking lot: Choose the upper lot for facilities or the lower lot for a shorter walk to the waterfall",
+      "From Route 35, follow signs to the upper lot for general parking.",
       "Visit the visitor center: Use restrooms and get information about walking paths",
-      "Upper viewpoint: Walk to the upper platform for a panoramic view of the waterfall",
-      "Lower pathway: Descend to the lower walking path for a closer view (can get wet from mist)",
+      "Look down the canyon from the upper platform.",
+      "If the trail is open, walk towards the spray and return the same way.",
       "Photography: Capture the rainbow effect on sunny days from the upper platform",
       "Gullfoss Café: Enjoy Icelandic food and hot drinks at the visitor center restaurant",
       "Souvenir shopping: Browse the gift shop for Icelandic wool products and souvenirs"

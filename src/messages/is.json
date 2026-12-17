@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "Gullfoss: bílastæði, útsýnispallar og leiðarvísir fyrir gesti",
-    "description": "Skipuleggðu heimsókn að Gullfossi. Upplýsingar um bílastæði, aðgang, útsýnispalla, gönguleiðir, vetraraðstæður og ferðir um Gullna hringinn."
+    "title": "Gullfoss á Íslandi | Útsýnisstaðir, bílastæði og vetrarfærð",
+    "description": "Sjáðu báðar fossbrúnir frá efri pallinum eða fylgdu neðri stígnum nær Gullfossi. Kynntu þér bílastæðin við veg 35 og mögulegar lokanir að vetri."
   },
   "hero": {
     "title": "Gullfoss",
     "subtitle": "Friðland við Gullfoss · Gullni hringurinn, Ísland",
     "rating": "4.8",
     "reviewCount": "9.143 umsagnir á Google",
-    "hours": "Opið allan sólarhringinn",
+    "hours": "Skoðaðu skilti á staðnum",
     "openMaps": "Sjá staðsetningu",
     "bgImage": "/gallery/Gullfoss Nature Reserve_03.jpg",
     "h1": "Gullfoss — gullni fossinn á Hvítá"
@@ -22,9 +22,9 @@
       "title": "Góð ráð fyrir heimsókn",
       "items": [
         "Komdu snemma að morgni eða seinni part dags fyrir mýkri birtu og færri gesti",
-        "Aðgangur að fossinum er ókeypis og svæðið er opið allt árið",
+        "Skoðaðu bæði þrep fossins að ofan áður en þú ákveður hvort þú gengur niður.",
         "Notaðu vatnsheld föt því úðinn getur verið mikill, sérstaklega á sumrin",
-        "Ekki sleppa gönguleiðinni upp á efra útsýnissvæðið"
+        "Athugaðu lokanir á neðri stígnum áður en þú ferð niður stigann."
       ]
     },
     "highlights": {
@@ -63,12 +63,12 @@
   "hours": {
     "title": "Opnunartími",
     "fortress": "Friðland og útsýnispallar",
-    "fortressDesc": "Opið allan sólarhringinn alla daga vikunnar, frír aðgangur að öllum útsýnissvæðum",
-    "fortressTime": "24 tímar",
+    "fortressDesc": "Kannaðu veður og færð áður en þú leggur af stað. Þótt vegur 35 sé fær geta göngustígar verið lokaðir.",
+    "fortressTime": "Skoðaðu skilti á staðnum",
     "cafe": "Gullfosskaffi og gestamiðstöð",
     "cafeDesc": "Opnunartími breytist eftir árstíðum og þjónustu á svæðinu",
     "cafeTime": "Breytilegt eftir árstíðum",
-    "tip": "Friðlandið og útsýnissvæðin eru opin allan sólarhringinn allt árið. Sumarið er vatnsmest, en að vetri getur neðri stígurinn lokast vegna hálku — kynntu þér veg- og veðurfar áður en þú leggur af stað.",
+    "tip": "Þegar úðinn frýs getur neðri stígurinn lokast. Mikill snjór getur líka lokað stiganum milli bílastæðanna óháð stígnum. Virtu lokanir og fylgdu leiðbeiningum landvarða.",
     "summer": "Gestamiðstöð (sumar)",
     "summerTime": "09:00 - 20:00",
     "winter": "Gestamiðstöð (vetur)",
@@ -84,8 +84,8 @@
     "free": "Ókeypis aðgangur",
     "fortressDesc": "Gullfoss og friðlandið í kring eru opin án aðgangseyris.",
     "catacombs": "Bílastæðaupplýsingar",
-    "catacombsDesc": "Bílastæðin efra og neðra megin við Gullfoss eru um þessar mundir ókeypis fyrir einkabíla, ferðamannarútur og aðgengileg stæði (skoðað í október 2026).",
-    "catacombsNote": "Efra bílastæðið er við gestamiðstöð, salerni og kaffihús. Neðra stæðið er styttra frá neðri útsýnisstöðunum, en neðri stígurinn getur lokast að vetri vegna hálku. Nánar á bílastæðasíðunni.",
+    "catacombsDesc": "Fylgdu skiltum að Gullfossi. Almennt bílastæði er á efra svæðinu við Gullfosskaffi. Þar hefst gönguleiðin að efri útsýnispallinum.",
+    "catacombsNote": "Neðra bílastæðið er eingöngu fyrir hópferðabíla og bíla hreyfihamlaðra. Það gildir líka þegar efra stæðið er fullt.",
     "garden": "Fossaskoðun og gönguleiðir",
     "gardenPrice": "Ókeypis",
     "rosenborg": "Staða bílastæða",
@@ -138,10 +138,10 @@
     "title": "Ráðlögð heimsóknarleið",
     "overview": "Flestir verja 1 til 2 klukkustundum við Gullfoss. Ef þú ekur Gullna hringinn er eðlilegt að koma hingað eftir Geysi og nýta bæði efri og neðri útsýnissvæði.",
     "steps": [
-      "Leggdu a efra eđa nedra bilastaedi eftir thvi hvada gonguleid og thjonustu thu vilt nyta",
+      "Fylgdu skiltum frá vegi 35 að almenna stæðinu á efra svæðinu.",
       "Farðu við í gestamiðstöðina fyrir salerni, upplýsingar og veðurstöðuna á stígum",
-      "Byrjaðu á efra útsýnissvæðinu fyrir heildarsýn yfir fossinn og gljúfrið",
-      "Farðu síðan niður neðri stíginn til að komast nær fossinum og finna betur kraft vatnsins",
+      "Horfðu niður í gljúfrið af efri pallinum.",
+      "Sé stígurinn opinn má ganga nær úðanum og fara sömu leið til baka.",
       "Nýttu sólskinsstundir til að mynda regnboga í úðanum",
       "Hvíldu þig í kaffihúsinu og hitaðu þig upp ef veður er svalt",
       "Athugaðu ástand stíga áður en þú ferð niður neðri gönguleiðina yfir vetrartímann"

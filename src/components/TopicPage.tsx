@@ -2,6 +2,13 @@ import { Link } from '@/i18n/navigation';
 import { getTopicUi, type TopicContent } from '@/lib/topics';
 import type { SiteLocale } from '@/lib/site';
 
+const contentSources = {
+  en: ['Parking and access', 'Lower path', 'Stairs'],
+  zh: ['停车与通行', '下层步道', '连接楼梯'],
+  is: ['Bílastæði og aðgengi', 'Neðri stígur', 'Stigi'],
+  da: ['Parkering og adgang', 'Nedre sti', 'Trappe'],
+};
+
 type Props = {
   locale: SiteLocale;
   content: TopicContent;
@@ -128,6 +135,12 @@ export default function TopicPage({ locale, content, related }: Props) {
 
       <p className="text-xs mb-10" style={{ color: 'var(--text-muted)' }}>
         {ui.updatedLabel}: {content.updatedNote}
+        <br />
+        <a className="underline" href="https://www.nattura.is/en/visit/gullfoss">{contentSources[locale][0]}</a>
+        {' · '}
+        <a className="underline" href="https://ust.is/umhverfisstofnun/frettir/stok-frett/2017/11/04/Gongustig-vid-Gullfoss-lokad-The-lower-footpath-at-Gullfoss-waterfall-has-been-closed/">{contentSources[locale][1]} (2017)</a>
+        {' · '}
+        <a className="underline" href="https://ust.is/umhverfisstofnun/frettir/stok-frett/2022/02/08/Mikill-snjor-a-gongustigum-vid-Gullfoss/">{contentSources[locale][2]} (2022)</a>
       </p>
 
       {related.length > 0 && (

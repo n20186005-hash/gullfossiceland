@@ -68,24 +68,24 @@ const hreflangByLocale: Record<SiteLocale, string> = {
 
 const homeSeoByLocale: Record<SiteLocale, { title: string; description: string }> = {
   en: {
-    title: 'Gullfoss Waterfall Iceland | Parking, Views & Visitor Guide',
+    title: 'Gullfoss Waterfall, Iceland | Viewpoints, Parking & Winter Access',
     description:
-      'Plan your visit to Gullfoss Waterfall in Iceland. Find parking information, entrance fees, viewpoints, walking trails, winter access tips and Golden Circle travel advice.',
+      'Choose between the upper panorama and the lower spray trail at Gullfoss Waterfall. Find the right car park on Route 35 and check which paths can close in winter.',
   },
   zh: {
-    title: '冰岛黄金瀑布 Gullfoss｜停车、观景台与游览指南',
+    title: '冰岛黄金瀑布 Gullfoss｜上下观景台、停车与冬季通行',
     description:
-      '规划您的冰岛黄金瀑布（Gullfoss）行程：停车场与停车费用、门票与开放时间、观景台、徒步步道、冬季路况提示以及黄金圈路线建议。',
+      '黄金瀑布只看一处选哪里？比较上层全景和下层近水步道，辨认 35 号公路旁的普通停车场、巴士与无障碍车位，了解冬季步道和楼梯封闭时如何调整路线。',
   },
   is: {
-    title: 'Gullfoss: bílastæði, útsýnispallar og leiðarvísir fyrir gesti',
+    title: 'Gullfoss á Íslandi | Útsýnisstaðir, bílastæði og vetrarfærð',
     description:
-      'Skipuleggðu heimsókn að Gullfossi. Upplýsingar um bílastæði, aðgang, útsýnispalla, gönguleiðir, vetraraðstæður og ferðir um Gullna hringinn.',
+      'Sjáðu báðar fossbrúnir frá efri pallinum eða fylgdu neðri stígnum nær Gullfossi. Kynntu þér bílastæðin við veg 35 og mögulegar lokanir að vetri.',
   },
   da: {
-    title: 'Gullfoss Island | parkering, udsigtspunkter og besøgsguide',
+    title: 'Gullfoss i Island | Udsigtspunkter, parkering og vinteradgang',
     description:
-      'Planlæg dit besøg ved Gullfoss på Island: parkering, entré, udsigtspunkter, vandrestier, vinterforhold og gode råd til turen på Golden Circle.',
+      'Se begge fald fra den øvre platform, eller følg den nedre sti tættere på Gullfoss. Find den rette parkering ved vej 35, og læs om vinterlukninger.',
   },
 };
 
@@ -113,130 +113,130 @@ const faqTitleByLocale: Record<SiteLocale, string> = {
 const homeFaqByLocale: Record<SiteLocale, Array<{ question: string; answer: string }>> = {
   en: [
     {
-      question: 'Is parking free at Gullfoss?',
+      question: 'Which viewpoint should I choose at Gullfoss?',
       answer:
-        'Yes. Parking at both the upper and lower Gullfoss car parks is currently free for private cars, tour buses and accessible parking users. Details, walking distances and winter tips are on our Gullfoss parking page.',
+        'For a single stop, start at the upper platform. From above you can follow the Hvítá over both drops and see where it turns into the canyon.',
     },
     {
-      question: 'Is there an entrance fee for Gullfoss Waterfall?',
+      question: 'Where should I turn off Route 35?',
       answer:
-        'No. Gullfoss Waterfall and the surrounding nature reserve are free to visit, with no ticket and no gate. The viewing areas are open 24 hours a day, year-round.',
+        'Follow the signs for Gullfoss and use the upper car park by Gullfosskaffi for general parking. The path to the upper platform starts here.',
     },
     {
-      question: 'What are the opening hours for Gullfoss Nature Reserve?',
+      question: 'Who can park in the lower lot?',
       answer:
-        'The nature reserve (Friðland við Gullfoss) and the waterfall viewpoints are open 24 hours a day, year-round. The visitor center, restaurant and shop follow seasonal opening hours.',
+        'The lower car park is reserved for buses and accessible parking for visitors with reduced mobility. It is not overflow parking, even if the upper lot is full.',
     },
     {
-      question: 'Are there hiking trails and is the area dog-friendly?',
+      question: 'Can I reach a viewpoint without using stairs?',
       answer:
-        'Yes. Short maintained walking paths connect the car parks with the upper and lower viewpoints. Dogs are generally welcome on a leash on the marked paths.',
+        'The two parking levels are linked by stairs. If you use a wheelchair or need to avoid steps, ask a ranger which route from your space to a viewpoint and back is passable today.',
     },
     {
-      question: 'Is Gullfoss part of a national park in Iceland?',
+      question: 'What closes in winter?',
       answer:
-        'No. Gullfoss is a designated nature reserve, protected since 1979, and one of the three core stops on the Golden Circle, usually visited together with Þingvellir National Park and the Geysir geothermal area.',
+        'Frozen spray can close the lower footpath. Heavy snow can also close the stairs between the lots separately. Follow barriers and ranger instructions even if others walk past.',
     },
     {
-      question: 'Can I visit Gullfoss in winter?',
+      question: 'What if the lower path is closed?',
       answer:
-        'Yes, and the frozen spray is spectacular. Route 35 is ploughed but conditions change quickly, and the lower path can close when it is icy. Check road and weather conditions before you drive.',
+        'Check the upper approach separately. If it is open, you can still see both drops without descending. If that route is blocked too, turn back.',
     },
   ],
   zh: [
     {
-      question: 'Gullfoss 停车免费吗？',
+      question: '黄金瀑布上下观景台怎么选？',
       answer:
-        '免费。Gullfoss 上下两个停车场目前对私家车、旅游巴士和无障碍停车位使用者均免费开放。步行距离、上下停车场差异与冬季停车提示请见我们的停车指南页面。',
+        '只看一处，优先选上层观景台。从高处能看清 Hvítá 河接连跌落两级、转入峡谷的全貌。',
     },
     {
-      question: '黄金瀑布需要门票吗？',
+      question: '从 35 号公路驶入后往哪里开？',
       answer:
-        '不需要。Gullfoss 瀑布及其周边自然保护区免费开放，不设门票与闸口，各观景区全年 24 小时开放。',
+        '沿 Gullfoss 路牌进入，普通自驾车请前往 Gullfosskaffi 咖啡馆旁的上层停车场。通往上层观景台的步道从这里起步。',
     },
     {
-      question: '黄金瀑布自然保护区的开放时间是？',
+      question: '哪些车可以停在下层？',
       answer:
-        '黄金瀑布自然保护区（Friðland við Gullfoss）与瀑布观景区全年 24 小时开放。游客中心、餐厅和商店则按季节调整营业时间。',
+        '下层停车场仅供巴士及行动不便游客使用的无障碍车辆停放。即使上层客满，也不要把下层当作普通备用车场。',
     },
     {
-      question: '景区内有步道吗？可以带宠物吗？',
+      question: '能避开楼梯去看瀑布吗？',
       answer:
-        '有。景区内设有维护良好的短途步道，连接停车场与上下观景台。通常允许牵引宠物犬沿标识步道同行。',
+        '两层停车场之间有楼梯。使用轮椅或需要避开台阶时，请先向巡护员确认当天从车位到观景点再返回的可行路线。',
     },
     {
-      question: '黄金瀑布属于冰岛国家公园吗？',
+      question: '冬季哪些路段可能封闭？',
       answer:
-        '不属于。Gullfoss 是自 1979 年起受保护的自然保护区，也是黄金圈三大核心景点之一，通常与辛格韦德利国家公园和 Geysir 地热区一同游览。',
+        '水雾结冰时，下层步道可能关闭。大雪还可能单独封闭两层停车场之间的楼梯。请遵守围栏和巡护员指示，不要跟随他人越栏。',
     },
     {
-      question: '冬季可以参观 Gullfoss 吗？',
+      question: '下层步道关闭后还能看什么？',
       answer:
-        '可以，冬季结冰的水雾景观非常壮观。35 号公路会除雪，但路况变化很快，步道结冰时下层步道可能关闭，出发前请查询路况与天气。',
+        '另行确认上层通道是否开放。若可通行，留在上层就能看到两级瀑布。若上层也被封闭，请折返。',
     },
   ],
   is: [
     {
-      question: 'Er ókeypis að leggja við Gullfoss?',
+      question: 'Hvaðan er best að sjá Gullfoss?',
       answer:
-        'Já. Bæði efra og neðra bílastæðið við Gullfoss eru um þessar mundir ókeypis fyrir einkabíla, ferðamannarútur og aðgengileg stæði. Nánar um göngufjarlægðir og vetrarakstur er á bílastæðasíðunni.',
+        'Ef tíminn er knappur skaltu velja efri útsýnispallinn. Þaðan sérðu hvernig Hvítá fellur í tveimur þrepum og beygir inn í gljúfrið.',
     },
     {
-      question: 'Er aðgangseyrir að Gullfossi?',
+      question: 'Hvert á ég að aka af vegi 35?',
       answer:
-        'Nei. Gullfoss og fríðlandið í kring eru ókeypis og án aðgangseyris. Útsýnissvæðin eru opin allan sólarhringinn, allt árið.',
+        'Fylgdu skiltum að Gullfossi. Almennt bílastæði er á efra svæðinu við Gullfosskaffi. Þar hefst gönguleiðin að efri útsýnispallinum.',
     },
     {
-      question: 'Hver er opnunartími Gullfoss?',
+      question: 'Hverjir mega leggja á neðra bílastæðinu?',
       answer:
-        'Friðlandið við Gullfoss og útsýnissvæðin eru opin allan sólarhringinn, allt árið. Gestamiðstöð, veitingastaður og verslun fylgja hins vegar árstíðabundnum opnunartímum.',
+        'Neðra bílastæðið er eingöngu fyrir hópferðabíla og bíla hreyfihamlaðra. Það gildir líka þegar efra stæðið er fullt.',
     },
     {
-      question: 'Eru gönguleiðir og má taka með hund?',
+      question: 'Er hægt að komast að útsýnisstað án þess að fara um stiga?',
       answer:
-        'Já. Stuttar og merktar gönguleiðir tengja bílastæðin við efri og neðri útsýnispallana. Hundar eru almennt velkomnir á taumi á merktum leiðum.',
+        'Stigi tengir bílastæðin. Ef þú notar hjólastól eða þarft að forðast tröppur skaltu spyrja landvörð hvaða leið sé fær frá bílastæðinu að útsýnisstað og til baka þann daginn.',
     },
     {
-      question: 'Er Gullfoss hluti af þjóðgarði?',
+      question: 'Hvað getur lokast á veturna?',
       answer:
-        'Nei. Gullfoss er friðland sem hefur verið friðlýst frá 1979 og eitt af þremur meginstoppum Gullna hringsins, oft heimsótt samhliða Þingvöllum og Geysi.',
+        'Þegar úðinn frýs getur neðri stígurinn lokast. Mikill snjór getur líka lokað stiganum milli bílastæðanna óháð stígnum. Virtu lokanir og fylgdu leiðbeiningum landvarða.',
     },
     {
-      question: 'Er hægt að heimsækja Gullfoss að vetri?',
+      question: 'Hvað ef neðri stígurinn er lokaður?',
       answer:
-        'Já, og frosinn fossúðinn er stórkostlegur. Vegur 35 er mokaður en aðstæður breytast hratt og neðri stígurinn getur lokast vegna hálku. Kynntu þér veg- og veðurfar áður en þú leggur af stað.',
+        'Athugaðu sérstaklega leiðina að efri pallinum. Sé hún opin má sjá bæði þrep fossins án þess að ganga niður. Snúðu við ef sú leið er líka lokuð.',
     },
   ],
   da: [
     {
-      question: 'Er parkering gratis ved Gullfoss?',
+      question: 'Hvilket udsigtspunkt ved Gullfoss skal jeg vælge?',
       answer:
-        'Ja. Både den øvre og den nedre parkeringsplads ved Gullfoss er i øjeblikket gratis for personbiler, turistbusser og handicapparkering. Se vores parkeringsside for gangafstande og vintertips.',
+        'Har du kun tid til ét stop, så vælg den øvre platform. Her kan du følge Hvítá over begge fald og se floden dreje ind i kløften.',
     },
     {
-      question: 'Er der entré til Gullfoss?',
+      question: 'Hvor skal jeg køre hen fra vej 35?',
       answer:
-        'Nej. Gullfoss og naturreservatet omkring er gratis at besøge, uden billet og uden indgangsport. Udsigtsområderne er åbne døgnet rundt hele året.',
+        'Følg skiltene mod Gullfoss. Brug den øvre parkeringsplads ved Gullfosskaffi til almindelig parkering. Her begynder stien til den øvre platform.',
     },
     {
-      question: 'Hvad er åbningstiderne for Gullfoss Naturreservat?',
+      question: 'Hvem må parkere på den nedre plads?',
       answer:
-        'Naturreservatet (Friðland við Gullfoss) og vandfaldets udsigtspunkter er åbne døgnet rundt hele året. Visitor center, restaurant og butik følger sæsonbestemte åbningstider.',
+        'Den nedre plads er forbeholdt busser og handicapparkering for besøgende med nedsat mobilitet. Det gælder også, når den øvre plads er fuld.',
     },
     {
-      question: 'Er der vandrestier, og er området hundevenligt?',
+      question: 'Kan jeg komme til et udsigtspunkt uden trapper?',
       answer:
-        'Ja. Korte, afmærkede stier forbinder parkeringspladserne med de øvre og nedre udsigtspunkter. Hunde er normalt velkomne i snor på de afmærkede ruter.',
+        'En trappe forbinder de to parkeringspladser. Bruger du kørestol eller har du brug for at undgå trin, så spørg en naturvejleder på stedet, hvilken vej der er farbar fra bilen til udsigtspunktet og tilbage i dag.',
     },
     {
-      question: 'Er Gullfoss en del af en nationalpark på Island?',
+      question: 'Hvad kan lukke om vinteren?',
       answer:
-        'Nej. Gullfoss er et naturreservat, fredet siden 1979, og et af de tre hovedstop på Golden Circle – ofte besøgt sammen med Þingvellir National Park og Geysir-området.',
+        'Når vandstøvet fryser, kan den nedre sti lukke. Kraftigt snefald kan også lukke trappen mellem pladserne uafhængigt af stien. Respektér afspærringer og personalets anvisninger.',
     },
     {
-      question: 'Kan man besøge Gullfoss om vinteren?',
+      question: 'Hvad kan jeg se, hvis den nedre sti er lukket?',
       answer:
-        'Ja, og den frosne vandstøv er spektakulær. Vej 35 bliver ryddet, men forholdene skifter hurtigt, og den nedre sti kan lukke ved is. Tjek vej- og vejrforhold, før du kører.',
+        'Undersøg adgangen til den øvre platform særskilt. Er vejen fri, kan du se begge fald uden at gå ned. Vend om, hvis også den vej er spærret.',
     },
   ],
 };
