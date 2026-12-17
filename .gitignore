@@ -57,3 +57,7 @@ temp/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Cloudflare build outputs
+.open-next/
+.wrangler/

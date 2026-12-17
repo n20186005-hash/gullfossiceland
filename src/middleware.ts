@@ -29,7 +29,7 @@ function detectLocaleFromHeader(header: string | null): SiteLocale {
 function wwwRedirect(request: NextRequest) {
   const host = request.headers.get('host') || '';
 
-  if (!host.startsWith(`${APEX_HOST}`)) {
+  if (host.split(':')[0].toLowerCase() !== APEX_HOST) {
     return null;
   }
 
@@ -56,7 +56,9 @@ export default function middleware(request: NextRequest) {
       : detectLocaleFromHeader(request.headers.get('accept-language'));
 
     // Permanent redirect so that `/` and `/en` do not compete in search results.
-    return NextResponse.redirect(new URL(`/${locale}`, request.url), isBot ? 308 : 302);
+    const destination = new URL(request.url);
+    destination.pathname = `/${locale}`;
+    return NextResponse.redirect(destination, isBot ? 308 : 302);
   }
 
   return intlMiddleware(request);
